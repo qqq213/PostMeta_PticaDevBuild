@@ -200,7 +200,7 @@
 /datum/design/board/organdoc
 	name = "Organdoc"
 	desc = "An automatic surgical complex specialized in implantation and transplant operations."
-	id = "organdoc"
+	//id = "organdoc"
 	build_path = /obj/item/circuitboard/machine/organdoc
 	category = list(
 		RND_CATEGORY_COMPUTER + RND_SUBCATEGORY_COMPUTER_MEDICAL

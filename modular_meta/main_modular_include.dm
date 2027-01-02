@@ -31,7 +31,7 @@
 #include "features\uplink_items\includes.dm"
 #include "features\clown_traitor_sound\includes.dm"
 #include "features\woodgen\includes.dm"
-//#include "features\not_enough_medical\includes.dm" -- upstream 18.01.2026. Surgery overhaul has made this code obsolete
+#include "features\not_enough_medical\includes.dm" // -- upstream 18.01.2026. Surgery overhaul has made this code obsolete // -- 02.01.2027. The #313 stinks
 #include "features\more_cell_interactions\includes.dm"
 #include "features\makeshift_grenade_trap\includes.dm"
 #include "features\makeshift_tools\includes.dm"

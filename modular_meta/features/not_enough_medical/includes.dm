@@ -1,5 +1,5 @@
-#include "code\autodoc.dm"
-#include "code\beedoc.dm"
+//#include "code\autodoc.dm" //No Balls to fix this shit after 2025
+#include "code\beedoc.dm" //It just works, also pr #313 stink as he didn't do what I'm gona to do
 
 /datum/modpack/not_enough_medical
 	id = "not_enough_medical"
